@@ -1,0 +1,20 @@
+[package]
+name = "dbase-runner"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "run"
+path = "src/main.rs"
+
+[dependencies]
+dbase-shared = { path = "../shared" }
+dbase-scheduler = { path = "../scheduler" }
+dbase-tasks = { path = "../tasks" }
+async-trait = { workspace = true }
+chrono = { workspace = true }
+clap = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }

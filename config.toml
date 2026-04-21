@@ -1,0 +1,12 @@
+[scheduler]
+log_level = "info"
+
+[[scheduler.tasks]]
+name = "rfb_sync"
+enabled = true
+cron = "0 0 1 * *"
+
+[scheduler.tasks.config]
+webdav_base = "webdav://arquivos.receitafederal.gov.br/public.php/webdav"
+webdav_username = "YggdBLfdninEJX9"
+target_months_ago = 1

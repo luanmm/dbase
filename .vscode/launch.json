@@ -1,0 +1,199 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug unit tests in library 'dbase_api'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=dbase-api"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'api'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=api",
+                    "--package=dbase-api"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'api'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=api",
+                    "--package=dbase-api"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'dbase_shared'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=dbase-shared"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'run'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=run",
+                    "--package=dbase-runner"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'run'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=run",
+                    "--package=dbase-runner"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'dbase_scheduler'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=dbase-scheduler"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'scheduler'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=scheduler",
+                    "--package=dbase-scheduler"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'scheduler'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=scheduler",
+                    "--package=dbase-scheduler"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'dbase_tasks'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=dbase-tasks"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'runarchive'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=runarchive"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'runarchive'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=runarchive",
+                    "--package=runarchive"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'runarchive'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=runarchive",
+                    "--package=runarchive"
+                ]
+            }
+        },
+        {
+            "name": "Debug integration test 'extraction_tests'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--test=extraction_tests",
+                    "--package=runarchive"
+                ]
+            }
+        },
+        {
+            "name": "Debug integration test 'http_tests'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--test=http_tests",
+                    "--package=runarchive"
+                ]
+            }
+        },
+        {
+            "name": "Debug integration test 'parser_tests'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--test=parser_tests",
+                    "--package=runarchive"
+                ]
+            }
+        }
+    ]
+}

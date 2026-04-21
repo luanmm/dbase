@@ -1,0 +1,21 @@
+[package]
+name = "dbase-scheduler"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "scheduler"
+path = "src/main.rs"
+
+[dependencies]
+dbase-shared = { path = "../shared" }
+async-trait = { workspace = true }
+chrono = { workspace = true }
+clap = { workspace = true }
+cron = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
